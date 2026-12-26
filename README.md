@@ -56,7 +56,10 @@ Started with a raw medical claims dataset containing data quality issues.
 
 6. Power BI Dashboard
 
-To be added after completing the Power BI version.
+- Created an interactive Power BI Dashboard.
+- Developed DAX measures and KPI cards.
+- Added interactive slicers for Hospital, Claims status, and Claim Date.
+- Built visualizations for Claims Status, Claim Value, and Monthly Trends.
 
 ---
 
