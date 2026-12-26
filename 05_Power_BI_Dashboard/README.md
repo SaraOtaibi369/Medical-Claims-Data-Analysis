@@ -1,17 +1,17 @@
-#Power BI Dashboard – Medical Claims Analysis
+# Power BI Dashboard – Medical Claims Analysis
 
-##Overview:
+## Overview:
 
 This dashboard provides an interactive analysis of medical claims data using Microsoft Power BI.
 
-##Tools Used
+## Tools Used
 
 - Microsoft Power BI Desktop
 - DAX (Data Analysis Expressions)
 - Excel
 - Power Query
 
-##Dashboard Features
+## Dashboard Features
 
 KPI Cards
 
@@ -34,7 +34,7 @@ Interactive Filters
 - Claim Status
 - Claim Date
 
-##Key Skills Demonstrated
+## Key Skills Demonstrated
 
 - Data modeling
 - DAX measures
@@ -43,10 +43,14 @@ Interactive Filters
 - Data visualization
 - Healthcare claims analysis
 
-##Dataset
+## Dashboard Preview 
+[Medical Claims Dashboard](./Medical_Claims_Dashboard.png)
+
+
+## Dataset
 
 The project uses synthetic medical claims data for educational and portfolio purposes. No real patient information is included.
 
-##Project Objective
+## Project Objective
 
 To demonstrate practical Power BI skills through healthcare claims analysis and interactive reporting.
