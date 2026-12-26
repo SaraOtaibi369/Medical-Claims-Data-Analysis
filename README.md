@@ -69,7 +69,7 @@ Explore the project files and analysis stages:
 3. [Power Query](https://github.com/SaraOtaibi369/Medical-Claims-Data-Analysis/tree/main/03_Power_Query)
 4. [Pivot Table Analysis](./04_Pivot_Analysis/)
 5. [Power BI Dashboard](./05_Power_BI_Dashboard/)
-6. [Medical Claims Dashboard](./Medical_Claims_Dashboard.png/)
+6. [Medical Claims Dashboard](./Medical_Claims_Dashboard.png)
    
 ---
 
