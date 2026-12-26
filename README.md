@@ -67,6 +67,9 @@ Explore the project files and analysis stages:
 1. [Raw Data](./01_Raw_Data/)
 2. [Excel Data Cleaning](./02_Excel_Cleaning/)
 3. [Power Query](https://github.com/SaraOtaibi369/Medical-Claims-Data-Analysis/tree/main/03_Power_Query)
+4. [Pivot Table Analysis](./04_Pivot_Analysis/)
+5. [Power BI Dashboard](./05_Power_BI_Dashboard/)
+   
 ---
 
 ## Project Objective
