@@ -12,7 +12,8 @@ This project demonstrates an end-to-end medical claims data analysis workflow, s
 - Power Query
 - Pivot Tables
 - Pivot Charts
-- Power BI (In Progress)
+- DAX
+- Power BI (Completed)
 
 ## Project Workflow
 
