@@ -2,11 +2,11 @@
 
 ---
 
-##Project Overview
+## Project Overview
 
 This project demonstrates an end-to-end medical claims data analysis workflow, starting with raw data and progressing through data cleaning, transformation, analysis, and dashboard development.
 
-##Tools Used
+## Tools Used
 
 - Microsoft Excel
 - Power Query
@@ -14,7 +14,7 @@ This project demonstrates an end-to-end medical claims data analysis workflow, s
 - Pivot Charts
 - Power BI (In Progress)
 
-##Project Workflow
+## Project Workflow
 
 1. Raw Data
 
@@ -61,9 +61,15 @@ Started with a raw medical claims dataset containing data quality issues.
 - Added interactive slicers for Hospital, Claims status, and Claim Date.
 - Built visualizations for Claims Status, Claim Value, and Monthly Trends.
 
+## Project Files:
+Explore the project files and analysis stages:
+
+1. [Raw Data](./01_Raw_Data/)
+2. [Excel Data Cleaning](./02_Excel_Cleaning/)
+3. 
 ---
 
-##Project Objective
+## Project Objective
 
 To demonstrate practical data cleaning, transformation, analysis, and reporting skills using a healthcare-related dataset.
 
